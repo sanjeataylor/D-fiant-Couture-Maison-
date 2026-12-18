@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Maison | DËFIANT COUTURE MAISON</title>
+    <meta name="description" content="Discover the philosophy and identity of Dëfiant Couture Maison.">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="announcement-bar">
+        A Different Standard of Luxury
+    </div>
+
+    <header class="site-header">
+        <a class="header-logo" href="index.html" aria-label="Dëfiant Couture Maison home">
+            <img src="images/logo-monogram.png" alt="Dëfiant monogram">
+            <span class="header-wordmark">
+                <strong>DËFIANT</strong>
+                <small>COUTURE MAISON</small>
+            </span>
+        </a>
+
+        <button type="button" class="menu-button" id="menu-button">
+            Menu
+        </button>
+
+        <nav class="main-navigation" id="main-navigation">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Collections</a>
+            <a href="maison.html" class="active">The Maison</a>
+        </nav>
+
+        <div class="header-actions">
+            <button type="button" class="bag-button" id="bag-button">
+                Bag (<span id="bag-count">0</span>)
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="eyebrow">Our Philosophy</span>
+                <h1>Never Made to Blend In.</h1>
+                <p>
+                    DËFIANT COUTURE MAISON is built around individual
+                    expression, considered design and a confident
+                    approach to modern luxury.
+                </p>
+                <a class="button" href="shop.html">Explore the Collections</a>
+            </div>
+        </section>
+
+        <section class="page-section">
+            <div class="maison-content">
+                <span class="eyebrow">The Maison</span>
+
+                <h2>A Point of View, Worn With Confidence.</h2>
+
+                <p>
+                    We believe personal style should be an expression
+                    of identity, not an exercise in following the crowd.
+                    DËFIANT COUTURE MAISON brings together bold
+                    character, refined silhouettes and thoughtful details.
+                </p>
+
+                <p>
+                    Our approach balances the enduring appeal of classic
+                    fashion with a modern, independent spirit. Each piece
+                    is intended to help its wearer feel distinctive,
+                    considered and unmistakably themselves.
+                </p>
+
+                <h2>Our Motto</h2>
+
+                <p>
+                    <em>Wear your own standard.</em>
+                </p>
+
+                <p>
+                    Dëfiant is for those who trust their vision, value
+                    individuality and choose their own definition of
+                    elegance.
+                </p>
+
+                <h2>Our Design Principles</h2>
+
+                <p>
+                    <strong>Identity.</strong> Style should say something
+                    about the person wearing it.
+                </p>
+
+                <p>
+                    <strong>Intention.</strong> Every silhouette,
+                    combination and detail should have a purpose.
+                </p>
+
+                <p>
+                    <strong>Individuality.</strong> Luxury has room for
+                    personal expression, experimentation and confidence.
+                </p>
+            </div>
+        </section>
+
+        <section class="page-section" id="reviews">
+            <div class="section-heading">
+                <span class="eyebrow">The Client Experience</span>
+                <h2>Client Reviews</h2>
+                <p class="section-description">
+                    Share your experience with DËFIANT COUTURE MAISON.
+                </p>
+            </div>
+
+            <div class="review-grid" id="review-list">
+                <p class="empty-message">
+                    Loading client reviews...
+                </p>
+            </div>
+        </section>
+
+        <section class="page-section">
+            <div class="section-heading">
+                <span class="eyebrow">Your Perspective Matters</span>
+                <h2>Leave a Review</h2>
+                <p class="section-description">
+                    Tell us about your experience.
+                </p>
+            </div>
+
+            <form id="review-form" style="max-width: 600px; margin: 0 auto;">
+                <div class="form-group">
+                    <label for="review-name">Your Name</label>
+                    <input id="review-name" type="text"
+                           maxlength="60" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="review-rating">Your Rating</label>
+                    <select id="review-rating" required>
+                        <option value="">Select a rating</option>
+                        <option value="5">5 — Excellent</option>
+                        <option value="4">4 — Very Good</option>
+                        <option value="3">3 — Good</option>
+                        <option value="2">2 — Fair</option>
+                        <option value="1">1 — Poor</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="review-text">Your Review</label>
+                    <textarea id="review-text"
+                              rows="5"
+                              maxlength="600"
+                              placeholder="Share your thoughts..."
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="button">
+                    Submit Review
+                </button>
+            </form>
+
+            <div class="message"
+                 id="review-message"
+                 role="status"
+                 style="max-width: 600px; margin: 20px auto;"
+                 hidden></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="main-logo-wrap">
+            <img src="images/logo-main.png"
+                 alt="Dëfiant Couture Maison main logo"
+                 style="width: 180px;">
+        </div>
+
+        <div class="footer-content">
+            <div>
+                <h2 class="footer-title">DËFIANT COUTURE MAISON</h2>
+                <p style="color: var(--grey); font-size: 12px; margin-top: 8px;">
+                    Wear your own standard.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Collections</a>
+                <a href="maison.html">The Maison</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 DËFIANT COUTURE MAISON. All rights reserved.
+        </div>
+    </footer>
+
+    <div class="backdrop" id="product-backdrop" hidden></div>
+
+    <section class="modal"
+             id="product-modal"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="product-modal-title"
+             hidden>
+
+        <button type="button" class="close-button"
+                data-close-modal="product">Close</button>
+
+        <h2 id="product-modal-title">Product Details</h2>
+        <div id="product-details"></div>
+
+        <div class="form-group">
+            <label for="product-size">Select Size</label>
+            <select id="product-size">
+                <option value="">Choose a size</option>
+                <option value="XS">XS</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+                <option value="XXL">XXL</option>
+            </select>
+        </div>
+
+        <button type="button" class="button" id="add-to-bag">
+            Add to Bag
+        </button>
+
+        <div class="message" id="product-message" role="status" hidden></div>
+    </section>
+
+    <div class="backdrop" id="bag-backdrop" hidden></div>
+
+    <section class="modal"
+             id="bag-modal"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="bag-title"
+             hidden>
+
+        <button type="button" class="close-button"
+                data-close-modal="bag">Close</button>
+
+        <h2 id="bag-title">Your Shopping Bag</h2>
+        <div id="bag-items"></div>
+
+        <div class="bag-total" id="bag-total">Total: $0</div>
+
+        <button type="button" class="button" id="checkout-button">
+            Continue to Checkout
+        </button>
+    </section>
+
+    <div class="backdrop" id="checkout-backdrop" hidden></div>
+
+    <section class="modal"
+             id="checkout-modal"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="checkout-title"
+             hidden>
+
+        <button type="button" class="close-button"
+                data-close-modal="checkout">Close</button>
+
+        <h2 id="checkout-title">Checkout</h2>
+        <div class="checkout-summary" id="checkout-summary"></div>
+
+        <form id="checkout-form">
+            <div class="form-group">
+                <label for="customer-name">Full Name</label>
+                <input id="customer-name" type="text"
+                       autocomplete="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customer-email">Email Address</label>
+                <input id="customer-email" type="email"
+                       autocomplete="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customer-address">Street Address</label>
+                <input id="customer-address" type="text"
+                       autocomplete="street-address" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customer-city">City</label>
+                <input id="customer-city" type="text"
+                       autocomplete="address-level2" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customer-postal">Postal Code</label>
+                <input id="customer-postal" type="text"
+                       autocomplete="postal-code" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customer-country">Country</label>
+                <input id="customer-country" type="text"
+                       autocomplete="country-name" required>
+            </div>
+
+            <button type="submit" class="button">Place Order</button>
+        </form>
+
+        <div class="message" id="checkout-message"
+             role="status" hidden></div>
+    </section>
+
+</body>
+</html>

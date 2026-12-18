@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | DËFIANT COUTURE MAISON</title>
+    <meta name="description" content="Explore the Dëfiant Couture Maison menswear and womenswear collections.">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="announcement-bar">
+        A Different Standard of Luxury
+    </div>
+
+    <header class="site-header">
+        <a class="header-logo" href="index.html" aria-label="Dëfiant Couture Maison home">
+            <img src="images/logo-monogram.png" alt="Dëfiant monogram">
+            <span class="header-wordmark">
+                <strong>DËFIANT</strong>
+                <small>COUTURE MAISON</small>
+            </span>
+        </a>
+
+        <button type="button" class="menu-button" id="menu-button">
+            Menu
+        </button>
+
+        <nav class="main-navigation" id="main-navigation">
+            <a href="index.html">Home</a>
+            <a href="shop.html" class="active">Collections</a>
+            <a href="maison.html">The Maison</a>
+        </nav>
+
+        <div class="header-actions">
+            <button type="button" class="bag-button" id="bag-button">
+                Bag (<span id="bag-count">0</span>)
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <div class="section-heading">
+                <span class="eyebrow">DËFIANT COUTURE MAISON</span>
+                <h1 class="page-title">The Collections</h1>
+                <p class="section-description">
+                    Explore considered designs for every expression
+                    of personal style.
+                </p>
+            </div>
+
+            <div class="section-heading">
+                <span class="eyebrow">Shop By Collection</span>
+            </div>
+
+            <div class="filter-area" id="gender-filters">
+                <button type="button" class="filter-button active"
+                        data-gender="all">All Collections</button>
+
+                <button type="button" class="filter-button"
+                        data-gender="women">Womenswear</button>
+
+                <button type="button" class="filter-button"
+                        data-gender="men">Menswear</button>
+            </div>
+
+            <div class="filter-area" id="category-filters">
+                <button type="button" class="filter-button active"
+                        data-category="all">All Pieces</button>
+
+                <button type="button" class="filter-button"
+                        data-category="dresses">Dresses</button>
+
+                <button type="button" class="filter-button"
+                        data-category="tailoring">Tailoring</button>
+
+                <button type="button" class="filter-button"
+                        data-category="outerwear">Outerwear</button>
+
+                <button type="button" class="filter-button"
+                        data-category="tops">Tops</button>
+
+                <button type="button" class="filter-button"
+                        data-category="shirts">Shirts</button>
+
+                <button type="button" class="filter-button"
+                        data-category="knitwear">Knitwear</button>
+
+                <button type="button" class="filter-button"
+                        data-category="accessories">Accessories</button>
+            </div>
+
+            <p id="product-count"
+               style="color: var(--grey); font-size: 12px; margin-bottom: 22px;"
+               aria-live="polite"></p>
+
+            <div class="product-grid" id="product-grid">
+                <p class="empty-message">Loading the collection...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="main-logo-wrap">
+            <img src="images/logo-main.png"
+                 alt="Dëfiant Couture Maison main logo"
+                 style="width: 180px;">
+        </div>
+
+        <div class="footer-content">
+            <div>
+                <h2 class="footer-title">DËFIANT COUTURE MAISON</h2>
+                <p style="color: var(--grey); font-size: 12px; margin-top: 8px;">
+                    Wear your own standard.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Collections</a>
+                <a href="maison.html">The Maison</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 DËFIANT COUTURE MAISON. All rights reserved.
+        </div>
+    </footer>
+
+    <div class="backdrop" id="product-backdrop" hidden></div>
+
+    <section class="modal"
+             id="product-modal"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="product-modal-title"
+             hidden>
+
+        <button type="button" class="close-button"
+                data-close-modal="product">Close</button>
+
+        <h2 id="product-modal-title">Product Details</h2>
+        <div id="product-details"></div>
+
+        <div class="form-group">
+            <label for="product-size">Select Size</label>
+            <select id="product-size">
+                <option value="">Choose a size</option>
+                <option value="XS">XS</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+                <option value="XXL">XXL</option>
+            </select>
+        </div>
+
+        <button type="button" class="button" id="add-to-bag">
+            Add to Bag
+        </button>
+
+        <div class="message" id="product-message" role="status" hidden></div>
+    </section>
+
+    <div class="backdrop" id="bag-backdrop" hidden></div>
+
+    <section class="modal"
+             id="bag-modal"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="bag-title"
+             hidden>
+
+        <button type="button" class="close-button"
+                data-close-modal="bag">Close</button>
+
+        <h2 id="bag-title">Your Shopping Bag</h2>
+        <div id="bag-items"></div>
+
+        <div class="bag-total" id="bag-total">Total: $0</div>
+
+        <button type="button" class="button" id="checkout-button">
+            Continue to Checkout
+        </button>
+    </section>
+
+    <div class="backdrop" id="checkout-backdrop" hidden></div>
+
+    <section class="modal"
+             id="checkout-modal"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="checkout-title"
+             hidden>
+
+        <button type="button" class="close-button"
+                data-close-modal="checkout">Close</button>
+
+        <h2 id="checkout-title">Checkout</h2>
+        <div class="checkout-summary" id="checkout-summary"></div>
+
+        <form id="checkout-form">
+            <div class="form-group">
+                <label for="customer-name">Full Name</label>
+                <input id="customer-name" type="text"
+                       autocomplete="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customer-email">Email Address</label>
+                <input id="customer-email" type="email"
+                       autocomplete="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customer-address">Street Address</label>
+                <input id="customer-address" type="text"
+                       autocomplete="street-address" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customer-city">City</label>
+                <input id="customer-city" type="text"
+                       autocomplete="address-level2" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customer-postal">Postal Code</label>
+                <input id="customer-postal" type="text"
+                       autocomplete="postal-code" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customer-country">Country</label>
+                <input id="customer-country" type="text"
+                       autocomplete="country-name" required>
+            </div>
+
+            <button type="submit" class="button">Place Order</button>
+        </form>
+
+        <div class="message" id="checkout-message"
+             role="status" hidden></div>
+    </section>
+
+</body>
+</html>
